@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow AI — Управление задачами</title>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Round" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="container nav-wrapper">
+        <div class="logo" id="logoClick">
+            <div class="logo-icon">
+                <span class="material-icons-round">auto_awesome_mosaic</span>
+            </div>
+            <span>TaskFlow AI</span>
+        </div>
+        <button class="menu-toggle" id="menuToggle">
+            <span class="material-icons-round">menu</span>
+        </button>
+        <nav id="mainNav">
+            <a href="#concept" class="nav-link">Идея</a>
+            <a href="#social" class="nav-link">Доступ</a>
+            <a href="#ai" class="nav-link">AI Помощник</a>
+            <a href="#scenarios" class="nav-link">Сценарии</a>
+            <a href="#design" class="nav-link">Интерфейс</a>
+            <a href="#api" class="nav-link">API</a>
+        </nav>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="container hero-content">
+        <h1>Единое пространство<br>для любых задач</h1>
+        <p>Социальная система управления проектами, объединяющая мощь профессиональных трекеров и удобство привычных мессенджеров. Управление рабочими процессами, учёбой и домашними делами в одном приложении.</p>
+        <div class="hero-buttons">
+            <a href="#concept" class="btn btn-primary">О концепции</a>
+            <a href="#design" class="btn btn-secondary">Смотреть интерфейс</a>
+        </div>
+    </div>
+</section>
+
+<section id="concept" class="section-bg-white">
+    <div class="container">
+        <div class="section-header">
+            <h2>01. Один аккаунт — разные роли</h2>
+            <p>Решение проблемы разрозненности инструментов. TaskFlow AI — это самостоятельное приложение, которое подстраивается под контекст пользователя.</p>
+        </div>
+
+        <div class="grid-3">
+            <div class="feature-card">
+                <div class="icon-box bg-blue">
+                    <span class="material-icons-round">business_center</span>
+                </div>
+                <h3>Бизнес и Работа</h3>
+                <p>Выстраивание сложных процессов. Подключение к командной доске, назначение исполнителей и блокировка важных этапов от случайных изменений.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="icon-box bg-purple">
+                    <span class="material-icons-round">school</span>
+                </div>
+                <h3>Учеба и Саморазвитие</h3>
+                <p>Ведение плана подготовки к экзаменам. Визуализация прогресса, прикрепление ссылок на материалы и контроль дедлайнов.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="icon-box bg-green">
+                    <span class="material-icons-round">home</span>
+                </div>
+                <h3>Дом и Семья</h3>
+                <p>Список покупок или дел по дому доступен всем членам семьи. Уведомления приходят в приложение, исключая потерю информации.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="social">
+    <div class="container">
+        <div class="grid-2 align-center">
+            <div class="text-content">
+                <h2>02. Гибкая система доступа</h2>
+                <p class="lead">Логика администрирования групп из мессенджеров адаптирована для управления задачами.</p>
+                <p>Предложенное решение позволяет находить пользователей по никнейму, отправлять приглашения и настраивать права доступа индивидуально для каждого участника.</p>
+                
+                <ul class="check-list">
+                    <li>
+                        <div class="check-icon">
+                            <span class="material-icons-round">verified</span>
+                        </div>
+                        <div class="check-content">
+                            <span class="check-title">Глобальный поиск:</span>
+                            <span class="check-desc">Добавление людей по их @username.</span>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="check-icon">
+                            <span class="material-icons-round">verified</span>
+                        </div>
+                        <div class="check-content">
+                            <span class="check-title">Детальные настройки:</span>
+                            <span class="check-desc">Возможность разрешить просмотр, но запретить удаление или редактирование.</span>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="permissions-demo">
+                <div class="perm-header">
+                    <div class="user-info">
+                        <div class="avatar-circle">Н</div>
+                        <div>
+                            <strong>Новый Сотрудник</strong>
+                            <span>@new_junior</span>
+                        </div>
+                    </div>
+                    <span class="badge-role">Участник</span>
+                </div>
+                <div class="perm-body">
+                    <div class="perm-item">
+                        <span>Видеть задачи</span>
+                        <div class="toggle active"></div>
+                    </div>
+                    <div class="perm-item">
+                        <span>Перемещать карточки</span>
+                        <div class="toggle active"></div>
+                    </div>
+                    <div class="perm-item">
+                        <span>Менять описание</span>
+                        <div class="toggle inactive"></div>
+                    </div>
+                    <div class="perm-item">
+                        <span>Удалять задачи</span>
+                        <div class="toggle inactive"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="ai" class="section-bg-dark">
+    <div class="container">
+        <div class="section-header text-white">
+            <h2>03. Интеграция Gemini 3.0 Pro</h2>
+            <p>Внедрен искусственный интеллект, который помогает формулировать мысли. Система не просто хранит текст, а анализирует его суть.</p>
+        </div>
+
+        <div class="ai-showcase">
+            <div class="ai-card">
+                <div class="ai-header">
+                    <span class="material-icons-round">edit_note</span>
+                    <h4>Умное перефразирование</h4>
+                </div>
+                <div class="ai-body">
+                    <div class="input-msg">
+                        <span class="label">Исходный текст:</span>
+                        <p>"Надо что-то сделать с кнопкой входа, она кривая"</p>
+                    </div>
+                    <div class="arrow-down">
+                        <span class="material-icons-round">arrow_downward</span>
+                    </div>
+                    <div class="output-msg">
+                        <span class="label">Результат обработки:</span>
+                        <p class="typing-effect">"UI Баг: Кнопка авторизации имеет неверное выравнивание. Необходимо исправить CSS стили для формы входа."</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="ai-card">
+                <div class="ai-header">
+                    <span class="material-icons-round">psychology</span>
+                    <h4>Глубокий анализ</h4>
+                </div>
+                <div class="ai-body center-content">
+                    <p>Анализ задачи на риски и подзадачи...</p>
+                    <div class="tags-container">
+                        <span class="tag tag-bug">Ошибка</span>
+                        <span class="tag tag-high">Срочно</span>
+                        <span class="tag tag-frontend">Фронтенд</span>
+                    </div>
+                    <p class="ai-caption">Автоматическое определение типа и приоритета</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="scenarios">
+    <div class="container">
+        <div class="section-header">
+            <h2>04. Примеры использования</h2>
+        </div>
+        
+        <div class="scenario-grid">
+            <div class="scenario-box">
+                <div class="scenario-icon">
+                    <span class="material-icons-round">domain</span>
+                </div>
+                <h3>Рабочий процесс</h3>
+                <ol class="scenario-steps">
+                    <li>Тимлид создает доску "Разработка".</li>
+                    <li>Через поиск находит сотрудника <code>@developer_alex</code>.</li>
+                    <li><strong>Настройка прав:</strong> Выдача доступа. Разрешение перемещать задачи, но блокировка удаления столбцов для сохранения структуры.</li>
+                    <li>Разработчик получает приглашение и приступает к работе.</li>
+                </ol>
+            </div>
+
+            <div class="scenario-box">
+                <div class="scenario-icon">
+                    <span class="material-icons-round">cottage</span>
+                </div>
+                <h3>Семейные дела</h3>
+                <ol class="scenario-steps">
+                    <li>Мама создает задачу "Большая стирка" и назначает детей.</li>
+                    <li>Нажимает кнопку <strong>AI Анализ</strong>.</li>
+                    <li>Система расписывает шаги: "1. Рассортировать по цветам. 2. Загрузить белое. 3. Развесить."</li>
+                    <li>Дети видят четкий чек-лист и уведомление в приложении.</li>
+                </ol>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="design" class="section-bg-white">
+    <div class="container">
+        <div class="section-header">
+            <h2>05. Интерфейс приложения</h2>
+            <p>Прототипы основных экранов, спроектированные для удобства пользователя.</p>
+        </div>
+        
+        <div class="mockup-grid">
+            
+            <div class="mockup-wrapper">
+                <h4>Личный кабинет (Дашборд)</h4>
+                <div class="ui-mockup dashboard-ui">
+                    <div class="ui-header">
+                        <div class="ui-logo">TaskFlow</div>
+                        <div class="ui-avatar"></div>
+                    </div>
+                    <div class="ui-content">
+                        <div class="ui-title">Мои доски</div>
+                        <div class="ui-cards-row">
+                            <div class="ui-card-mini card-work">
+                                <span>Проект X</span>
+                                <small>Работа</small>
+                            </div>
+                            <div class="ui-card-mini card-home">
+                                <span>Дом</span>
+                                <small>Личное</small>
+                            </div>
+                            <div class="ui-card-mini card-add">
+                                <span>+</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mockup-wrapper">
+                <h4>Доска задач (Канбан)</h4>
+                <div class="ui-mockup board-ui">
+                    <div class="ui-header-board">
+                        <span>Проект X</span>
+                        <div class="ui-avatars-group">
+                            <div class="av"></div><div class="av"></div>
+                        </div>
+                    </div>
+                    <div class="ui-columns">
+                        <div class="ui-column">
+                            <div class="col-head">Нужно сделать</div>
+                            <div class="task-card">Макет сайта</div>
+                            <div class="task-card">API тесты</div>
+                        </div>
+                        <div class="ui-column">
+                            <div class="col-head">В работе</div>
+                            <div class="task-card active-task">
+                                <span>Интеграция AI</span>
+                                <div class="tag-mini">Dev</div>
+                            </div>
+                        </div>
+                        <div class="ui-column">
+                            <div class="col-head">Готово</div>
+                            <div class="task-card done">Регистрация</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mockup-wrapper">
+                <h4>Редактор задачи + AI</h4>
+                <div class="ui-mockup modal-ui">
+                    <div class="modal-window">
+                        <div class="modal-line title-line"></div>
+                        <div class="modal-area"></div>
+                        <div class="ai-buttons-row">
+                            <div class="btn-ai">AI Переписать</div>
+                            <div class="btn-ai-strong">AI Анализ</div>
+                        </div>
+                        <div class="modal-line short"></div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section id="api">
+    <div class="container">
+        <div class="section-header">
+            <h2>06. Взаимодействие с сервером</h2>
+            <p>Полное описание REST API методов, реализованных для управления системой.</p>
+        </div>
+
+        <div class="api-container">
+            <div class="api-group">
+                <h3>Пользователи и Авторизация</h3>
+                <div class="endpoint">
+                    <span class="method post">POST</span> 
+                    <span class="url">/api/auth/register</span>
+                    <span class="desc">Регистрация нового пользователя</span>
+                </div>
+                <div class="endpoint">
+                    <span class="method post">POST</span> 
+                    <span class="url">/api/auth/login</span>
+                    <span class="desc">Вход в систему</span>
+                </div>
+                <div class="endpoint">
+                    <span class="method get">GET</span> 
+                    <span class="url">/api/users/search?query=@alex</span>
+                    <span class="desc">Поиск пользователей по никнейму</span>
+                </div>
+                <div class="endpoint">
+                    <span class="method put">PUT</span> 
+                    <span class="url">/api/users/profile</span>
+                    <span class="desc">Обновление данных профиля</span>
+                </div>
+            </div>
+
+            <div class="api-group">
+                <h3>Доски и Доступ</h3>
+                <div class="endpoint">
+                    <span class="method get">GET</span> 
+                    <span class="url">/api/boards</span>
+                    <span class="desc">Получение списка досок пользователя</span>
+                </div>
+                <div class="endpoint">
+                    <span class="method post">POST</span> 
+                    <span class="url">/api/boards</span>
+                    <span class="desc">Создание новой доски</span>
+                </div>
+                <div class="endpoint">
+                    <span class="method post">POST</span> 
+                    <span class="url">/api/boards/{id}/invite</span>
+                    <span class="desc">Отправка приглашения пользователю</span>
+                </div>
+                <div class="endpoint">
+                    <span class="method put">PUT</span> 
+                    <span class="url">/api/boards/{id}/permissions</span>
+                    <span class="desc">Настройка прав доступа участника</span>
+                </div>
+                <div class="endpoint">
+                    <span class="method delete">DELETE</span> 
+                    <span class="url">/api/boards/{id}</span>
+                    <span class="desc">Удаление доски</span>
+                </div>
+            </div>
+
+            <div class="api-group">
+                <h3>Задачи и Колонки</h3>
+                <div class="endpoint">
+                    <span class="method post">POST</span> 
+                    <span class="url">/api/boards/{id}/columns</span>
+                    <span class="desc">Добавление нового столбца</span>
+                </div>
+                <div class="endpoint">
+                    <span class="method put">PUT</span> 
+                    <span class="url">/api/boards/{id}/columns/{colId}/lock</span>
+                    <span class="desc">Блокировка/разблокировка столбца</span>
+                </div>
+                <div class="endpoint">
+                    <span class="method post">POST</span> 
+                    <span class="url">/api/tasks</span>
+                    <span class="desc">Создание задачи</span>
+                </div>
+                <div class="endpoint">
+                    <span class="method put">PUT</span> 
+                    <span class="url">/api/tasks/{taskId}</span>
+                    <span class="desc">Редактирование или перемещение</span>
+                </div>
+                <div class="endpoint">
+                    <span class="method delete">DELETE</span> 
+                    <span class="url">/api/tasks/{taskId}</span>
+                    <span class="desc">Удаление задачи</span>
+                </div>
+            </div>
+
+            <div class="api-group">
+                <h3>Искусственный Интеллект</h3>
+                <div class="endpoint">
+                    <span class="method post">POST</span> 
+                    <span class="url">/api/ai/analyze</span>
+                    <span class="desc">Глубокий анализ задачи (Gemini Pro)</span>
+                </div>
+                <div class="endpoint">
+                    <span class="method post">POST</span> 
+                    <span class="url">/api/ai/reword</span>
+                    <span class="desc">Переписывание текста в другом стиле</span>
+                </div>
+                <div class="endpoint">
+                    <span class="method post">POST</span> 
+                    <span class="url">/api/ai/suggest-type</span>
+                    <span class="desc">Автоматическое определение типа</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container">
+        <p class="student-name">Автор: Парамонов Артемий</p>
+        <p class="project-info">Учебный проект МФТИ</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+<script>
+    if (window.location.hash) {
+        window.history.replaceState(null, null, window.location.pathname);
+    }
+    if (history.scrollRestoration) {
+        history.scrollRestoration = 'manual';
+    }
+    window.scrollTo(0, 0);
+    window.onload = function () {
+        window.scrollTo(0, 0);
+    }
+</script>
+</body>
+</html>
